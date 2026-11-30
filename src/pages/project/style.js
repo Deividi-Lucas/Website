@@ -1,13 +1,15 @@
 import styled from 'styled-components'
 
 export const Main = styled.div`
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
 
-  div {
+  .cards {
+    flex: 1;
     display: flex;
     justify-content: center;
+    align-items: flex-start;
     flex-wrap: wrap;
   }
 `
