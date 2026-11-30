@@ -7,7 +7,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Project" element={<Project />} />
+        <Route path="/project" element={<Project />} />
       </Routes>
     </BrowserRouter>
   )

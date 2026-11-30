@@ -12,11 +12,12 @@ export const About = styled.div`
     text-align: start;
   }
   p {
-    text-align: justify;
+    text-align: left;
+    line-height: 1.6;
   }
 `
 
-export const Main = styled.div`
+export const Main = styled.main`
   display: flex;
   margin: 2rem;
   justify-content: center;

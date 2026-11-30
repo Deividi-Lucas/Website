@@ -8,7 +8,7 @@ export default function Header() {
       <nav>
         <div className="photo_link">
           <Link to="/">
-            <img src={dev} alt="dev" />
+            <img src={dev} alt="Início" />
           </Link>
         </div>
         <div className="link">

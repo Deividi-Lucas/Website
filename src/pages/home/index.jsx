@@ -10,9 +10,9 @@ export default function Home() {
       <Header />
       <Main>
         <div style={{ textShadow: '1px 3px 0.5rem black' }}>
-          <img src={perfil_photo} alt="Mymainphoto" className="perfil-main" />
+          <img src={perfil_photo} alt="Foto de Deividi Lucas" className="perfil-main" />
           <h1>Deividi Lucas</h1>
-          <h4>De Cuiaba-MT</h4>
+          <p className="location">De Cuiabá-MT</p>
         </div>
         <About
           style={{
@@ -21,26 +21,30 @@ export default function Home() {
         >
           <h2>Sobre mim</h2>
           <p>
-            Olá, sou Deividi Lucas, sou brasileiro, Tenho atualmente 20 anos.
-            Atualmente trabalho como Auxiliar Administrativo em uma empresa no
-            ramo da engenharia, mexendo com a infraestrutura de rede, sistema de
-            automação. Por tanto tive interesse em mexer com programação a
-            partir de 2021, por causa de um evento escolar do ensino médio,
-            neste evento foi apresentando uma faculdade na área de tecnologia de
-            informação e apresentado a grade curricular. Na qual estava descrito
-            a área de programação e uma linguagem 'python', desde já venho
-            estudando sobre programação desde de dezembro de 2021. A primeira
-            linguagem na qual eu tive contado foi python, porém não mantive um
-            estudo por muito tempo. Nesta caminhada de estudo resolvi adquirir
-            conhecimento no Front-end pelo qual um colega de trabalho indicou.
-            Agora mantenho estudando sobre Front-end desenvolvendo em HTML | CSS
-            | JAVASCRIPT
+            Olá, sou Deividi Lucas, brasileiro, e tenho atualmente 20 anos.
+            Trabalho como Auxiliar Administrativo em uma empresa do ramo da
+            engenharia, lidando com infraestrutura de rede e sistemas de
+            automação.
+          </p>
+          <p>
+            Meu interesse por programação começou em 2021, em um evento escolar
+            do ensino médio, onde foi apresentada uma faculdade na área de
+            tecnologia da informação e sua grade curricular, que incluía
+            programação e a linguagem Python. Desde dezembro de 2021 venho
+            estudando programação.
+          </p>
+          <p>
+            Python foi a primeira linguagem com a qual tive contato, porém não
+            mantive os estudos por muito tempo. Nessa caminhada, decidi me
+            aprofundar no Front-end, por indicação de um colega de trabalho.
+            Hoje sigo estudando Front-end e desenvolvendo com HTML, CSS e
+            JavaScript.
           </p>
 
           <h2>Objetivo</h2>
           <p>
-            Tenho como objetivo trabalhar na área de programação, pela grande
-            questão de tecnologia e curiosidade, estou pronto para novos
+            Meu objetivo é trabalhar na área de programação, movido pelo
+            interesse em tecnologia e pela curiosidade. Estou pronto para novos
             desafios.
           </p>
         </About>
